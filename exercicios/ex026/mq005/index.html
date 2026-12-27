@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu">
+
+</head>
+
+<body>
+    <header>
+        <h1>Meu Site</h1>
+        <i id="burguer" class="material-symbols-outlined" onclick="clickMenu()">menu</i>
+        <menu id="itens">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>Testando Media Queries</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. A perspiciatis at facere, eaque eum
+                dignissimos ipsam corporis maxime alias voluptatem distinctio sed! Sequi obcaecati sit repellat, quidem
+                odio aperiam soluta! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus dolores
+                tempore voluptates, numquam doloremque iusto fuga culpa, doloribus eaque odio provident quasi? Quo
+                laudantium nihil necessitatibus dolore itaque. Natus, adipisci. Lorem ipsum dolor, sit amet consectetur
+                adipisicing elit. Harum voluptas maiores adipisci, laudantium molestias, molestiae distinctio esse odit
+                vitae animi mollitia optio sunt officia temporibus eius. Officiis necessitatibus eum earum!
+            </p>
+
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo enim cum dolorum, ea quos aliquid,
+                illo velit est dignissimos iusto debitis. Quae impedit nisi recusandae omnis dolores vel reprehenderit
+                minus! Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque, cum, fugit nemo nam explicabo
+                fuga deserunt aut culpa quod qui beatae reprehenderit non unde necessitatibus facere iste quisquam vel
+                laudantium. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellendus magnam eligendi ipsa
+                ad cum quos, earum ex doloremque dicta mollitia cupiditate soluta debitis dolores natus quo. Possimus
+                illum itaque nihil!
+            </p>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa id facilis corrupti laborum omnis, est
+                temporibus maiores hic repudiandae quasi? Saepe fugiat harum sit laboriosam autem iure atque assumenda
+                consequatur! Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo quisquam pariatur sunt
+                labore, vero soluta sed ratione rem atque! Incidunt et in laboriosam repellat quidem inventore
+                voluptates suscipit amet ut? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui vel similique
+                doloribus fugit officia alias repudiandae nihil eum corrupti possimus corporis maxime exercitationem
+                repellendus dolore sequi voluptatem iusto, praesentium cumque?
+            </p>
+        </article>
+    </main>
+    <script>
+        function clickMenu() {
+            if (itens.style.display == 'block') {
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+
+</html>
